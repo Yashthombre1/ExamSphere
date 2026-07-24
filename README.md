@@ -1,2 +1,13 @@
 # ExamSphere
-ExamSphere is a web-based online examination platform that enables admins to create, manage, and monitor exams while allowing students to take secure online tests. It features role-based access, question management, automated evaluation, result generation, and performance tracking.
+
+ExamSphere is a modern online examination system designed to simplify the process of conducting exams. The platform allows administrators to create and manage tests, monitor student participation, and analyze results, while students can securely attempt exams from anywhere.
+
+## Features
+- 👨‍💼 Admin Dashboard
+- 👨‍🎓 Student Portal
+- 📝 Create & Manage Exams
+- ❓ Question Bank Management
+- ⏰ Timed Online Tests
+- 📊 Automatic Evaluation
+- 📈 Result & Performance Analytics
+- 🔐 Secure Authentication & Role-Based Access
